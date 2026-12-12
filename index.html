@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="แดชบอร์ดสรุปผลสำรวจพี่เลี้ยงกิจกรรมค่ายกางเต็นท์ โดยไม่แสดงข้อมูลส่วนบุคคล">
+  <meta name="theme-color" content="#1d3b31">
+  <title>สรุปผลสำรวจพี่เลี้ยง | กิจกรรมค่ายกางเต็นท์</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700&family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root { color-scheme: light; --green: #1d3b31; --green-2: #2f6c54; --cream: #f4f7f5; --muted: #64748b; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--cream); color: #1e293b; font-family: Prompt, Sarabun, sans-serif; }
+    header { color: white; background: linear-gradient(115deg, #1d3b31, #275745 55%, #1d3b31); padding: 2rem 1rem 2.25rem; }
+    .wrap { width: min(1120px, 100% - 2rem); margin: 0 auto; }
+    .eyebrow { display: inline-flex; gap: .5rem; align-items: center; padding: .35rem .8rem; border: 1px solid #65a58966; border-radius: 999px; background: #275745; color: #e0efe7; font-size: .82rem; }
+    h1 { margin: 1rem 0 .45rem; font-size: clamp(1.45rem, 3vw, 2.25rem); line-height: 1.35; }
+    header p { margin: 0; color: #c2ded0; font-family: Sarabun, sans-serif; }
+    main { padding: 2rem 0 3rem; }
+    .notice { margin-bottom: 1.25rem; padding: 1rem 1.1rem; border: 1px solid #eabc6d; border-radius: 1rem; background: #fdf8ee; color: #683317; font: 400 .95rem/1.65 Sarabun, sans-serif; }
+    .notice strong { font-family: Prompt, sans-serif; }
+    .grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
+    .card, .panel { border: 1px solid #e2e8f0; border-radius: 1.15rem; background: white; box-shadow: 0 2px 6px #0f172a0a; }
+    .card { padding: 1.2rem; }
+    .label { color: var(--muted); font-size: .9rem; font-weight: 500; }
+    .number { margin-top: .55rem; font-size: clamp(2rem, 4vw, 2.65rem); line-height: 1.1; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .sub { margin-top: .5rem; color: var(--muted); font: .85rem/1.5 Sarabun, sans-serif; }
+    .green { color: var(--green-2); } .red { color: #be123c; } .amber { color: #b96518; }
+    .panel { margin-top: 1.25rem; padding: 1.35rem; }
+    h2 { margin: 0 0 .3rem; font-size: 1.15rem; }
+    .hint { margin: 0 0 1.25rem; color: var(--muted); font: .9rem/1.55 Sarabun, sans-serif; }
+    .bar-row { display: grid; grid-template-columns: minmax(115px, 170px) 1fr 3rem; gap: .8rem; align-items: center; margin: 1rem 0; font-size: .9rem; }
+    .track { height: .8rem; overflow: hidden; border-radius: 999px; background: #e2e8f0; }
+    .fill { height: 100%; border-radius: inherit; background: var(--green-2); }
+    .fill.red-fill { background: #e11d48; }
+    .value { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+    footer { border-top: 1px solid #e2e8f0; background: white; padding: 1.1rem; color: var(--muted); text-align: center; font: .82rem/1.6 Sarabun, sans-serif; }
+    @media (max-width: 760px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 420px) { .grid { grid-template-columns: 1fr; } .bar-row { grid-template-columns: 105px 1fr 2.3rem; gap: .5rem; font-size: .82rem; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="eyebrow"><span aria-hidden="true">⛺</span> กิจกรรมค่ายกางเต็นท์ · 10 มกราคม 2570</div>
+      <h1>สรุปผลสำรวจจำนวนพี่เลี้ยง</h1>
+      <p>ภาพรวมความพร้อมและการอนุญาตจากผู้ปกครอง</p>
+    </div>
+  </header>
+  <main class="wrap">
+    <aside class="notice" role="note"><strong>ข้อมูลเพื่อเผยแพร่สาธารณะ:</strong> หน้านี้แสดงเฉพาะยอดสรุป ไม่เผยแพร่ชื่อ เบอร์โทร Line ID รายชื่อติดต่อ หรือข้อมูลที่ใช้ระบุตัวบุคคล และไม่ได้เชื่อมต่อกับ Google Sheets</aside>
+    <section class="grid" aria-label="สรุปตัวเลขสำคัญ">
+      <article class="card"><div class="label">การตอบกลับทั้งหมด</div><div class="number">59</div><div class="sub">รายการตอบกลับ</div></article>
+      <article class="card"><div class="label">สะดวกเข้าร่วม</div><div class="number green">53</div><div class="sub">ประมาณ 90% ของคำตอบ</div></article>
+      <article class="card"><div class="label">ไม่สะดวกเข้าร่วม</div><div class="number red">6</div><div class="sub">ประมาณ 10% ของคำตอบ</div></article>
+      <article class="card"><div class="label">ผู้ปกครองอนุญาต</div><div class="number amber">57</div><div class="sub">ไม่อนุญาต 2 รายการ</div></article>
+    </section>
+    <section class="panel" aria-labelledby="availability-title">
+      <h2 id="availability-title">ความพร้อมเข้าร่วมกิจกรรม</h2>
+      <p class="hint">จำนวนจากคำตอบทั้งหมด 59 รายการ</p>
+      <div class="bar-row"><span>สะดวก</span><div class="track" role="img" aria-label="สะดวก 53 จาก 59 รายการ"><div class="fill" style="width:89.83%"></div></div><span class="value">53</span></div>
+      <div class="bar-row"><span>ไม่สะดวก</span><div class="track" role="img" aria-label="ไม่สะดวก 6 จาก 59 รายการ"><div class="fill red-fill" style="width:10.17%"></div></div><span class="value">6</span></div>
+      <div class="bar-row"><span>ผู้ปกครองอนุญาต</span><div class="track" role="img" aria-label="อนุญาต 57 จาก 59 รายการ"><div class="fill" style="width:96.61%"></div></div><span class="value">57</span></div>
+      <div class="bar-row"><span>ผู้ปกครองไม่อนุญาต</span><div class="track" role="img" aria-label="ไม่อนุญาต 2 จาก 59 รายการ"><div class="fill red-fill" style="width:3.39%"></div></div><span class="value">2</span></div>
+    </section>
+    <section class="panel">
+      <h2>ขอบเขตข้อมูล</h2>
+      <p class="hint" style="margin-bottom:0">แดชบอร์ดนี้เป็นข้อมูลสรุปจากชุดคำตอบที่ได้รับ ณ เวลาจัดทำ ไม่มีการอัปเดตอัตโนมัติ หากต้องการเผยแพร่ข้อมูลรายบุคคลหรือเปิดการซิงค์ข้อมูล ควรได้รับความยินยอมที่เหมาะสมและใช้ช่องทางที่จำกัดสิทธิ์เข้าถึง</p>
+    </section>
+  </main>
+  <footer>แดชบอร์ดสรุปกิจกรรมค่ายกางเต็นท์ · แสดงผลเฉพาะข้อมูลรวม</footer>
+</body>
+</html>
